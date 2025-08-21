@@ -15,7 +15,7 @@ For the installation follow the [installation instructions](https://habitica.fan
 Additional information and steps are given below.
 
 ### Getting the script
-You can find the source code of the script on [Google Apps Script](https://script.google.com/d/1Ratt-J01CfNcS78A9zCLah6h44PurAZU5Z1lgquwb9UZO5RLrOkMQLWt/edit?usp=sharing).
+You can find the source code of the script on [Google Apps Script](https://script.google.com/home/projects/1Ratt-J01CfNcS78A9zCLah6h44PurAZU5Z1lgquwb9UZO5RLrOkMQLWt).
 
 ### Deploying the script
 When you open the script interface by clicking the URL listed under "Web app", you will already see the list of all your quests. Those are provided with their key, the number of scrolls you own and the full name of the quest. The key is a clickable link, that can be used directly to launch one of your quests.
@@ -31,8 +31,6 @@ Users and authors alike can contribute to this template and a hassle-free script
 |  |  |  |
 | :---: | :---: | --- |
 | :lady_beetle: | [Issues](https://github.com/ramotar/habitica-launch-quests-with-link/issues) | If you detect an issue, feel free to raise it |
-| :grey_question: | [Questions](https://github.com/ramotar/habitica-launch-quests-with-link/discussions/categories/q-a) | Any questions you have, are welcome |
-| :bulb: | [Suggestions](https://github.com/ramotar/habitica-launch-quests-with-link/discussions/categories/suggestions) | I will be happy to discuss your suggestions |
 
 ## Acknowledgement
 * This version is based on the original [Launch Quests with Link](https://habitica.fandom.com/wiki/Launch_Quests_With_Link) by [Snefferdy](https://habitica.com/profile/7d2dce0e-4197-407b-b40f-8b5530774486)
